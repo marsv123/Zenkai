@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+.next/
+out/
+dist/
+build/
+
+# Environment files (use Replit Secrets instead)
+.env
+.env.*
+client/.env
+server/.env
+contracts/.env
+
+# Private keys and secrets
+*private*
+*secret*
+*key.json
+wallet.json
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+contracts/cache/
+
+# Compiled contracts (can be regenerated)
+contracts/compiled/
+
+# Deployment scripts with sensitive data
+contracts/*-deploy.js
+contracts/fund-*.js
+contracts/test-*.js
+
+# Logs and debug files
+*.log
+logs/
+/tmp/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Replit specific
+.replit
+.upm/
+.config/
+
+# Screenshots and assets (optional - comment out if you want to include them)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Local database
+*.db
+*.sqlite

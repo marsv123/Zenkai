@@ -1,0 +1,288 @@
+{
+  "navigation": {
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "create": "Create",
+    "dashboard": "Dashboard",
+    "upload": "Upload Data",
+    "monetize": "Monetize Data", 
+    "build": "Build AI",
+    "train": "Train AI",
+    "tokenize": "Tokenize AI"
+  },
+  "uploadPage": {
+    "headline": "Secure your datasets on-chain.",
+    "subHeadline": "With built-in ownership and zero-knowledge privacy protection, powered by 0G Network.",
+    "button": "Upload & Register",
+    "sections": {
+      "datasetInfo": {
+        "title": "Dataset Information",
+        "description": "Provide rich metadata like descriptions, categories and tags to boost credibility and maximize dataset discovery."
+      },
+      "zeroG": {
+        "title": "Powered by 0G Network", 
+        "description": "Your data is stored on 0G's decentralized infrastructure with optional zero-knowledge privacy protection, ensuring ownership and security."
+      },
+      "metadata": {
+        "title": "Metadata Matters",
+        "description": "Rich metadata increases your dataset's discoverability and builds credibility with potential buyers. Include detailed descriptions, proper categorization, and relevant tags."
+      }
+    },
+    "fields": {
+      "title": "Dataset Title",
+      "titlePlaceholder": "Enter a descriptive title for your dataset",
+      "category": "Category/Type",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe your dataset's contents, collection methodology, and potential use cases",
+      "tags": "Tags/Annotations",
+      "tagsPlaceholder": "machine-learning, finance, time-series (comma separated)",
+      "ipfsHash": "IPFS Hash",
+      "ipfsPlaceholder": "ipfs://your-dataset-hash",
+      "price": "Price in ZAI Tokens"
+    }
+  },
+  "monetizePage": {
+    "headline": "Monetize Your Data",
+    "subHeadline": "Choose your monetization strategy and maximize your dataset's earning potential.",
+    "button": "Publish for Rent or Sale",
+    "sections": {
+      "pricingStrategy": {
+        "title": "Pricing Strategy",
+        "description": "Choose how you want to monetize your dataset"
+      },
+      "suggestedPricing": {
+        "title": "AI-Powered Price Suggestions",
+        "description": "Our algorithm analyzes similar datasets to suggest optimal pricing"
+      },
+      "earningsPreview": {
+        "title": "Potential Earnings Preview", 
+        "description": "See projected earnings and market exposure before publishing"
+      }
+    },
+    "options": {
+      "subscription": "Rent",
+      "subscriptionDesc": "Recurring revenue from ongoing access",
+      "oneTime": "One-time Sale",
+      "oneTimeDesc": "Single purchase, full ownership transfer",
+      "custom": "Custom Pricing",
+      "customDesc": "Set your own price based on unique value"
+    }
+  },
+  "buildPage": {
+    "headline": "Build AI models with ease.",
+    "subHeadline": "Custom AI pipelines with modular components tailored to your needs.",
+    "button": "Start Building",
+    "sections": {
+      "pipeline": {
+        "title": "Step 2: Build Your AI Pipeline",
+        "description": "Drag and drop your preferred AI models into a visual pipeline."
+      },
+      "blocks": {
+        "title": "Step 1: Choose Your AI Building Blocks", 
+        "description": "Pre-configured AI modules for common tasks, ready to use."
+      },
+      "preview": {
+        "title": "Run Pipeline Preview",
+        "description": "Real-time visualization of your AI architecture"
+      }
+    },
+    "blocks": {
+      "dataInput": "Data Input",
+      "dataInputDesc": "Load and preprocess data",
+      "neuralNetwork": "Neural Network", 
+      "neuralNetworkDesc": "Core ML architecture",
+      "optimizer": "Optimizer",
+      "optimizerDesc": "Training optimization",
+      "hyperparams": "Hyperparameters",
+      "hyperparamsDesc": "Model configuration"
+    }
+  },
+  "trainPage": {
+    "headline": "Train your AI models",
+    "subHeadline": "Link models and datasets, run training sessions, and improve performance.", 
+    "button": "Run Training",
+    "testButton": "Test Run",
+    "sections": {
+      "datasetSelection": {
+        "title": "Dataset Selection",
+        "description": "Choose datasets for training your AI model"
+      },
+      "trainingConfig": {
+        "title": "Training Configuration",
+        "description": "Configure training parameters and monitoring"
+      },
+      "performance": {
+        "title": "Performance Monitoring",
+        "description": "Real-time training metrics and validation results"
+      }
+    },
+    "status": {
+      "idle": "Ready to Train",
+      "preparing": "Preparing Training Data",
+      "training": "Training in Progress",
+      "testing": "Running Test",
+      "completed": "Training Completed",
+      "failed": "Training Failed"
+    }
+  },
+  "tokenizePage": {
+    "headline": "Tokenize your AI",
+    "subHeadline": "Turn your AI model into an investable asset via tokenization.",
+    "button": "Tokenize Model", 
+    "sections": {
+      "modelSelection": {
+        "title": "Select AI Model",
+        "description": "Choose a trained model to tokenize"
+      },
+      "tokenomics": {
+        "title": "Tokenomics Configuration",
+        "description": "Define pricing and revenue sharing parameters"
+      },
+      "marketplace": {
+        "title": "Marketplace Listing",
+        "description": "List your tokenized model for trading and usage"
+      }
+    },
+    "fields": {
+      "queryPrice": "Per-Query Price",
+      "queryPriceDesc": "Price charged for each API call to your model",
+      "revenueShare": "Revenue Sharing",
+      "revenueShareDesc": "Percentage of profits shared with token holders",
+      "tokenSupply": "Token Supply",
+      "tokenSupplyDesc": "Total number of tokens to mint",
+      "stakingRewards": "Staking Rewards",
+      "stakingRewardsDesc": "Rewards for token holders who stake"
+    }
+  },
+  "homePage": {
+    "hero": {
+      "headline": "Intelligent agents driving an",
+      "subHeadline": "Our platform is a decentralized intelligence economy designed to scale data and AI monetization. Datasets and models become liquid, revenue-generating assets. Enabled and built on 0G, participants can securely upload, rent, and monetize datasets, while building, training, and tokenizing AI models in a single seamless dApp. Every contribution carries ownership, reputation, and exit liquidity. As data compounds, models improve, driving usage.",
+      "primaryButton": "Get Started",
+      "secondaryButton": "Learn More"
+    },
+    "featuredDatasets": {
+      "title": "Featured Datasets",
+      "description": "Curated intelligence for AI innovation"
+    },
+    "about": {
+      "title": "About Our Platform",
+      "description": "Building the future of decentralized AI and data monetization"
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "description": "Simple steps to join the decentralized intelligence economy",
+      "steps": [
+        {
+          "title": "Upload Datasets",
+          "description": "Securely share your data with decentralized storage"
+        },
+        {
+          "title": "Discover Intelligence", 
+          "description": "Access diverse AI models and datasets in the marketplace"
+        },
+        {
+          "title": "Build the Future",
+          "description": "Create, train, and monetize AI models collaboratively"
+        }
+      ]
+    },
+    "metrics": {
+      "title": "Platform Metrics",
+      "description": "Real-time insights from the decentralized intelligence marketplace"
+    },
+    "contact": {
+      "title": "Get in touch",
+      "description": "Let's connect and build together"
+    }
+  },
+  "notFoundPage": {
+    "title": "404 Page Not Found",
+    "description": "Did you forget to add the page to the router?",
+    "homeButton": "Go Home"
+  },
+  "dashboardPage": {
+    "walletConnect": {
+      "title": "Connect Your Wallet", 
+      "description": "Connect your wallet to access your personal dashboard and manage your AI assets in the decentralized intelligence economy.",
+      "homeButton": "Return to Home"
+    },
+    "main": {
+      "title": "Your Dashboard",
+      "description": "Manage your AI assets and track your marketplace activity"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "activity": "Activity", 
+      "earnings": "Earnings",
+      "assets": "Assets",
+      "reputation": "Reputation"
+    },
+    "sections": {
+      "overview": "Wallet Overview",
+      "activity": "My Activity", 
+      "earnings": "Earnings & Spending",
+      "assets": "My Assets",
+      "reputation": "Reputation & Achievements"
+    },
+    "overview": {
+      "title": "Wallet Overview",
+      "balance": "ZAI Balance",
+      "address": "Wallet Address",
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "copy": "Copy Address"
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "noTransactions": "No transactions yet",
+      "viewAll": "View All Transactions",
+      "status": {
+        "pending": "Pending",
+        "confirmed": "Confirmed", 
+        "failed": "Failed",
+        "draft": "Draft"
+      }
+    },
+    "earnings": {
+      "title": "Earnings & Spending",
+      "totalEarned": "Total Earned",
+      "totalSpent": "Total Spent", 
+      "netPosition": "Net Position",
+      "thisMonth": "This Month",
+      "breakdown": "Breakdown"
+    },
+    "assets": {
+      "title": "My Assets",
+      "datasets": "Uploaded Datasets",
+      "models": "Tokenized Models",
+      "noAssets": "No assets yet",
+      "viewMarketplace": "Browse Marketplace"
+    },
+    "reputation": {
+      "title": "Reputation & Achievements",
+      "contributorScore": "Contributor Score",
+      "totalReviews": "Reviews Received",
+      "avgRating": "Average Rating",
+      "badges": "Achievement Badges",
+      "noBadges": "No badges earned yet"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error occurred",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "share": "Share",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "connectWallet": "Connect Wallet",
+    "disconnectWallet": "Disconnect Wallet",
+    "switchNetwork": "Switch Network",
+    "comingSoon": "Coming Soon"
+  }
+}
